@@ -1,0 +1,933 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hafiz Muhammad Burhan Sadiq | Full-Stack Developer</title>
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --surface: #131a2a;
+      --border: #232d42;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --primary: #38bdf8;
+      --tag-bg: rgba(56, 189, 248, 0.12);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+    body { background: var(--bg); color: var(--text); line-height: 1.6; }
+    .container { max-width: 1000px; margin: 0 auto; padding: 3rem 1.5rem; }
+    
+    /* Hero */
+    header { padding-bottom: 3rem; border-bottom: 1px solid var(--border); display: flex; align-items: center; gap: 2rem; flex-wrap: wrap; }
+    .avatar { width: 130px; height: 130px; border-radius: 50%; object-fit: cover; border: 3px solid var(--primary); flex-shrink: 0; }
+    .hero-content { flex: 1; min-width: 260px; }
+    .role-pill { display: inline-block; background: var(--tag-bg); color: var(--primary); padding: 0.3rem 0.85rem; border-radius: 999px; font-size: 0.85rem; font-weight: 600; margin-bottom: 0.85rem; }
+    h1 { font-size: 2.3rem; letter-spacing: -0.02em; margin-bottom: 0.75rem; line-height: 1.2; }
+    .bio { color: var(--muted); max-width: 680px; font-size: 1.05rem; margin-bottom: 1.5rem; }
+    .cta-group { display: flex; gap: 1rem; flex-wrap: wrap; }
+    .btn { padding: 0.65rem 1.25rem; border-radius: 6px; text-decoration: none; font-weight: 600; font-size: 0.92rem; transition: 0.2s; }
+    .btn-primary { background: var(--primary); color: #0b0f19; }
+    .btn-primary:hover { opacity: 0.9; }
+    .btn-outline { border: 1px solid var(--border); color: var(--text); }
+    .btn-outline:hover { border-color: var(--primary); color: var(--primary); }
+
+    /* Sections */
+    section { margin-top: 3rem; }
+    h2 { font-size: 1.4rem; margin-bottom: 1.25rem; color: var(--text); }
+
+    /* Tech Stack */
+    .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1rem; }
+    .skill-box { background: var(--surface); border: 1px solid var(--border); padding: 1.1rem; border-radius: 8px; }
+    .skill-box h3 { font-size: 0.95rem; color: var(--primary); margin-bottom: 0.4rem; }
+    .skill-box p { font-size: 0.88rem; color: var(--muted); }
+
+    /* Projects */
+    .project-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.25rem; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 1.5rem; display: flex; flex-direction: column; justify-content: space-between; }
+    .card-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem; }
+    .category { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--primary); font-weight: 700; }
+    .card h3 { font-size: 1.2rem; margin-bottom: 0.5rem; }
+    .card p { color: var(--muted); font-size: 0.92rem; margin-bottom: 1.25rem; }
+    .tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 1.25rem; }
+    .tag { background: var(--bg); border: 1px solid var(--border); color: var(--muted); font-size: 0.78rem; padding: 0.2rem 0.6rem; border-radius: 4px; }
+    .card-links { display: flex; gap: 1rem; border-top: 1px solid var(--border); padding-top: 1rem; font-size: 0.88rem; }
+    .card-links a { color: var(--primary); text-decoration: none; font-weight: 500; }
+    .card-links a:hover { text-decoration: underline; }
+
+    footer { margin-top: 4rem; padding-top: 2rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.88rem; text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img src="moon.jpg" alt="Hafiz Muhammad Burhan Sadiq" class="avatar" />
+      <div class="hero-content">
+        <span class="role-pill">Full-Stack Developer</span>
+        <h1>Hafiz Muhammad Burhan Sadiq</h1>
+        <p class="bio">
+          Software Engineering student specializing in end-to-end application development—building responsive web and mobile interfaces, RESTful backends, and normalized relational databases using Python, Flask, JavaScript, and SQL.
+        </p>
+        <div class="cta-group">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="https://github.com/Saleh561" target="_blank" class="btn btn-outline">GitHub (@Saleh561)</a>
+          <a href="mailto:hafizmburhan9@gmail.com" class="btn btn-outline">Get in Touch</a>
+        </div>
+      </div>
+    </header>
+
+    <section>
+      <h2>Technical Stack</h2>
+      <div class="skills-grid">
+        <div class="skill-box">
+          <h3>Frontend & Mobile UI</h3>
+          <p>HTML5, CSS3, Mobile-First Responsive Interfaces, UI/UX Prototyping, Vanilla JavaScript (ES6+)</p>
+        </div>
+        <div class="skill-box">
+          <h3>Backend</h3>
+          <p>Python, Flask, REST APIs, Role-Based Authentication, Payment Workflows (Stripe)</p>
+        </div>
+        <div class="skill-box">
+          <h3>Databases</h3>
+          <p>SQLite, Microsoft SQL Server (T-SQL), Relational Schema Design, Stored Procedures & Triggers</p>
+        </div>
+        <div class="skill-box">
+          <h3>Core CS & Tooling</h3>
+          <p>C++ (OOP & Data Structures), Git, GitHub, VS Code, Vercel Deployment</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Featured Engineering Projects</h2>
+      <div class="project-grid">
+        
+        <div class="card">
+          <div>
+            <div class="card-top"><span class="category">Full-Stack Application</span></div>
+            <h3>UniFlow Campus Portal</h3>
+            <p>End-to-end campus management platform for transport, hostel, and mess workflows featuring responsive student interfaces, admin approval pipelines, and Stripe payment integration.</p>
+            <div class="tags">
+              <span class="tag">Python</span><span class="tag">Flask</span><span class="tag">SQLite</span><span class="tag">HTML/CSS/JS</span><span class="tag">Stripe</span>
+            </div>
+          </div>
+          <div class="card-links">
+            <a href="https://github.com/Saleh561/UniFlow" target="_blank">Source Code &rarr;</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div>
+            <div class="card-top"><span class="category">Database & Backend Logic</span></div>
+            <h3>Fuel Supplier Management DB</h3>
+            <p>Normalized 7-table T-SQL relational database automating supply chain orders, stock threshold monitoring, audit logging, and financial reporting via stored procedures and triggers.</p>
+            <div class="tags">
+              <span class="tag">T-SQL</span><span class="tag">SQL Server</span><span class="tag">Stored Procedures</span><span class="tag">Triggers</span>
+            </div>
+          </div>
+          <div class="card-links">
+            <a href="https://github.com/Saleh561/Fuel-Supplier-Management-System" target="_blank">Source Code &rarr;</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div>
+            <div class="card-top"><span class="category">Web & Mobile UI/UX</span></div>
+            <h3>Responsive Interface Redesign</h3>
+            <p>Mobile-first frontend overhaul addressing layout hierarchy, cross-device responsiveness, visual consistency, and usability bottlenecks using clean semantic HTML and modern CSS.</p>
+            <div class="tags">
+              <span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">Mobile UI</span><span class="tag">Responsive Design</span>
+            </div>
+          </div>
+          <div class="card-links">
+            <a href="https://github.com/Saleh561/Page-Redesign" target="_blank">Source Code &rarr;</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div>
+            <div class="card-top"><span class="category">Systems & OOP Architecture</span></div>
+            <h3>University Transport & Smart Home Systems</h3>
+            <p>Modular C++ systems demonstrating multi-level inheritance, runtime polymorphism, custom operator overloading, templates, and dynamic memory management.</p>
+            <div class="tags">
+              <span class="tag">C++</span><span class="tag">OOP</span><span class="tag">Polymorphism</span><span class="tag">File Persistence</span>
+            </div>
+          </div>
+          <div class="card-links">
+            <a href="https://github.com/Saleh561/University-Transport-Management-System" target="_blank">Transport Repo &rarr;</a>
+            <a href="https://github.com/Saleh561/Smart-Home-Automation-System" target="_blank">Smart Home Repo &rarr;</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <footer>
+      <p>Built by Hafiz Muhammad Burhan Sadiq &bull; Deployed on Vercel</p>
+    </footer>
+  </div>
+</body>
+</html> -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hafiz Muhammad Burhan Sadiq | Full-Stack Developer</title>
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --surface: #131a2a;
+      --border: #232d42;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --primary: #38bdf8;
+      --tag-bg: rgba(56, 189, 248, 0.12);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+    body { background: var(--bg); color: var(--text); line-height: 1.6; }
+    .container { max-width: 1000px; margin: 0 auto; padding: 3rem 1.5rem; }
+    
+    /* Hero & Clickable DP */
+    header { padding-bottom: 3rem; border-bottom: 1px solid var(--border); display: flex; align-items: center; gap: 2rem; flex-wrap: wrap; }
+    .avatar-wrapper { position: relative; width: 130px; height: 130px; border-radius: 50%; cursor: pointer; flex-shrink: 0; overflow: hidden; border: 3px solid var(--primary); background: var(--surface); }
+    .avatar { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .avatar-overlay { position: absolute; inset: 0; background: rgba(11, 15, 25, 0.72); color: #fff; font-size: 0.78rem; font-weight: 600; display: flex; align-items: center; justify-content: center; text-align: center; padding: 0.5rem; opacity: 0; transition: opacity 0.2s; }
+    .avatar-wrapper:hover .avatar-overlay { opacity: 1; }
+
+    .hero-content { flex: 1; min-width: 260px; }
+    .role-pill { display: inline-block; background: var(--tag-bg); color: var(--primary); padding: 0.3rem 0.85rem; border-radius: 999px; font-size: 0.85rem; font-weight: 600; margin-bottom: 0.85rem; }
+    h1 { font-size: 2.3rem; letter-spacing: -0.02em; margin-bottom: 0.75rem; line-height: 1.2; }
+    .bio { color: var(--muted); max-width: 680px; font-size: 1.05rem; margin-bottom: 1.5rem; }
+    .cta-group { display: flex; gap: 1rem; flex-wrap: wrap; }
+    .btn { padding: 0.65rem 1.25rem; border-radius: 6px; text-decoration: none; font-weight: 600; font-size: 0.92rem; transition: 0.2s; }
+    .btn-primary { background: var(--primary); color: #0b0f19; }
+    .btn-primary:hover { opacity: 0.9; }
+    .btn-outline { border: 1px solid var(--border); color: var(--text); }
+    .btn-outline:hover { border-color: var(--primary); color: var(--primary); }
+
+    /* Sections */
+    section { margin-top: 3rem; }
+    h2 { font-size: 1.4rem; margin-bottom: 1.25rem; color: var(--text); }
+
+    /* Tech Stack */
+    .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1rem; }
+    .skill-box { background: var(--surface); border: 1px solid var(--border); padding: 1.1rem; border-radius: 8px; }
+    .skill-box h3 { font-size: 0.95rem; color: var(--primary); margin-bottom: 0.4rem; }
+    .skill-box p { font-size: 0.88rem; color: var(--muted); }
+
+    /* Projects */
+    .project-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.25rem; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 1.5rem; display: flex; flex-direction: column; justify-content: space-between; }
+    .card-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem; }
+    .category { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--primary); font-weight: 700; }
+    .card h3 { font-size: 1.2rem; margin-bottom: 0.5rem; }
+    .card p { color: var(--muted); font-size: 0.92rem; margin-bottom: 1.25rem; }
+    .tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 1.25rem; }
+    .tag { background: var(--bg); border: 1px solid var(--border); color: var(--muted); font-size: 0.78rem; padding: 0.2rem 0.6rem; border-radius: 4px; }
+    .card-links { display: flex; gap: 1rem; border-top: 1px solid var(--border); padding-top: 1rem; font-size: 0.88rem; }
+    .card-links a { color: var(--primary); text-decoration: none; font-weight: 500; }
+    .card-links a:hover { text-decoration: underline; }
+
+    footer { margin-top: 4rem; padding-top: 2rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.88rem; text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="avatar-wrapper" onclick="document.getElementById('dp-input').click()" title="Click to upload photo">
+        <img id="dp-preview" src="moon.jpg" alt="Hafiz Muhammad Burhan Sadiq" class="avatar" />
+        <div class="avatar-overlay">Change<br>Photo</div>
+      </div>
+      <input type="file" id="dp-input" accept="image/*" style="display: none;" />
+
+      <div class="hero-content">
+        <span class="role-pill">Full-Stack Developer</span>
+        <h1>Hafiz Muhammad Burhan Sadiq</h1>
+        <p class="bio">
+          Software Engineering student specializing in end-to-end application development—building responsive web and mobile interfaces, RESTful backends, and normalized relational databases using Python, Flask, JavaScript, and SQL.
+        </p>
+        <div class="cta-group">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="https://github.com/Saleh561" target="_blank" class="btn btn-outline">GitHub (@Saleh561)</a>
+          <a href="mailto:hafizmburhan9@gmail.com" class="btn btn-outline">Get in Touch</a>
+        </div>
+      </div>
+    </header>
+
+    <section>
+      <h2>Technical Stack</h2>
+      <div class="skills-grid">
+        <div class="skill-box">
+          <h3>Frontend & Mobile UI</h3>
+          <p>HTML5, CSS3, Mobile-First Responsive Interfaces, UI/UX Prototyping, Vanilla JavaScript (ES6+)</p>
+        </div>
+        <div class="skill-box">
+          <h3>Backend</h3>
+          <p>Python, Flask, REST APIs, Role-Based Authentication, Payment Workflows (Stripe)</p>
+        </div>
+        <div class="skill-box">
+          <h3>Databases</h3>
+          <p>SQLite, Microsoft SQL Server (T-SQL), Relational Schema Design, Stored Procedures & Triggers</p>
+        </div>
+        <div class="skill-box">
+          <h3>Core CS & Tooling</h3>
+          <p>C++ (OOP & Data Structures), Git, GitHub, VS Code, Vercel Deployment</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Featured Engineering Projects</h2>
+      <div class="project-grid">
+        
+        <div class="card">
+          <div>
+            <div class="card-top"><span class="category">Full-Stack Application</span></div>
+            <h3>UniFlow Campus Portal</h3>
+            <p>End-to-end campus management platform for transport, hostel, and mess workflows featuring responsive student interfaces, admin approval pipelines, and Stripe payment integration.</p>
+            <div class="tags">
+              <span class="tag">Python</span><span class="tag">Flask</span><span class="tag">SQLite</span><span class="tag">HTML/CSS/JS</span><span class="tag">Stripe</span>
+            </div>
+          </div>
+          <div class="card-links">
+            <a href="https://github.com/Saleh561/UniFlow" target="_blank">Source Code &rarr;</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div>
+            <div class="card-top"><span class="category">Database & Backend Logic</span></div>
+            <h3>Fuel Supplier Management DB</h3>
+            <p>Normalized 7-table T-SQL relational database automating supply chain orders, stock threshold monitoring, audit logging, and financial reporting via stored procedures and triggers.</p>
+            <div class="tags">
+              <span class="tag">T-SQL</span><span class="tag">SQL Server</span><span class="tag">Stored Procedures</span><span class="tag">Triggers</span>
+            </div>
+          </div>
+          <div class="card-links">
+            <a href="https://github.com/Saleh561/Fuel-Supplier-Management-System" target="_blank">Source Code &rarr;</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div>
+            <div class="card-top"><span class="category">Web & Mobile UI/UX</span></div>
+            <h3>Responsive Interface Redesign</h3>
+            <p>Mobile-first frontend overhaul addressing layout hierarchy, cross-device responsiveness, visual consistency, and usability bottlenecks using clean semantic HTML and modern CSS.</p>
+            <div class="tags">
+              <span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">Mobile UI</span><span class="tag">Responsive Design</span>
+            </div>
+          </div>
+          <div class="card-links">
+            <a href="https://github.com/Saleh561/Page-Redesign" target="_blank">Source Code &rarr;</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div>
+            <div class="card-top"><span class="category">Systems & OOP Architecture</span></div>
+            <h3>University Transport & Smart Home Systems</h3>
+            <p>Modular C++ systems demonstrating multi-level inheritance, runtime polymorphism, custom operator overloading, templates, and dynamic memory management.</p>
+            <div class="tags">
+              <span class="tag">C++</span><span class="tag">OOP</span><span class="tag">Polymorphism</span><span class="tag">File Persistence</span>
+            </div>
+          </div>
+          <div class="card-links">
+            <a href="https://github.com/Saleh561/University-Transport-Management-System" target="_blank">Transport Repo &rarr;</a>
+            <a href="https://github.com/Saleh561/Smart-Home-Automation-System" target="_blank">Smart Home Repo &rarr;</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <footer>
+      <p>Built by Hafiz Muhammad Burhan Sadiq &bull; Deployed on Vercel</p>
+    </footer>
+  </div>
+
+  <script>
+    const dpInput = document.getElementById('dp-input');
+    const dpPreview = document.getElementById('dp-preview');
+
+    // Load saved photo from browser storage if previously uploaded
+    const savedDp = localStorage.getItem('portfolio_dp');
+    if (savedDp) {
+      dpPreview.src = savedDp;
+    }
+
+    // Handle clicking the DP circle and choosing an image
+    dpInput.addEventListener('change', function () {
+      const file = this.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function (e) {
+        dpPreview.src = e.target.result;
+        localStorage.setItem('portfolio_dp', e.target.result);
+      };
+      reader.readAsDataURL(file);
+    });
+  </script>
+</body>
+</html> -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hafiz Muhammad Burhan Sadiq | Full-Stack Developer</title>
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --surface: #131a2a;
+      --border: #232d42;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --primary: #38bdf8;
+      --tag-bg: rgba(56, 189, 248, 0.12);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+    body { background: var(--bg); color: var(--text); line-height: 1.6; }
+    .container { max-width: 1000px; margin: 0 auto; padding: 3rem 1.5rem; }
+    
+    /* Hero & Clickable DP */
+    header { padding-bottom: 3rem; border-bottom: 1px solid var(--border); display: flex; align-items: center; gap: 2rem; flex-wrap: wrap; }
+    .avatar-wrapper { position: relative; width: 130px; height: 130px; border-radius: 50%; cursor: pointer; flex-shrink: 0; overflow: hidden; border: 3px solid var(--primary); background: var(--surface); }
+    .avatar { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .avatar-overlay { position: absolute; inset: 0; background: rgba(11, 15, 25, 0.72); color: #fff; font-size: 0.78rem; font-weight: 600; display: flex; align-items: center; justify-content: center; text-align: center; padding: 0.5rem; opacity: 0; transition: opacity 0.2s; }
+    .avatar-wrapper:hover .avatar-overlay { opacity: 1; }
+
+    .hero-content { flex: 1; min-width: 260px; }
+    .role-pill { display: inline-block; background: var(--tag-bg); color: var(--primary); padding: 0.3rem 0.85rem; border-radius: 999px; font-size: 0.85rem; font-weight: 600; margin-bottom: 0.85rem; }
+    h1 { font-size: 2.3rem; letter-spacing: -0.02em; margin-bottom: 0.75rem; line-height: 1.2; }
+    .bio { color: var(--muted); max-width: 680px; font-size: 1.05rem; margin-bottom: 1.5rem; }
+    .cta-group { display: flex; gap: 1rem; flex-wrap: wrap; }
+    .btn { padding: 0.65rem 1.25rem; border-radius: 6px; text-decoration: none; font-weight: 600; font-size: 0.92rem; transition: 0.2s; }
+    .btn-primary { background: var(--primary); color: #0b0f19; }
+    .btn-primary:hover { opacity: 0.9; }
+    .btn-outline { border: 1px solid var(--border); color: var(--text); }
+    .btn-outline:hover { border-color: var(--primary); color: var(--primary); }
+
+    /* Sections */
+    section { margin-top: 3rem; }
+    h2 { font-size: 1.4rem; margin-bottom: 1.25rem; color: var(--text); }
+
+    /* Tech Stack */
+    .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1rem; }
+    .skill-box { background: var(--surface); border: 1px solid var(--border); padding: 1.1rem; border-radius: 8px; }
+    .skill-box h3 { font-size: 0.95rem; color: var(--primary); margin-bottom: 0.4rem; }
+    .skill-box p { font-size: 0.88rem; color: var(--muted); }
+
+    /* Projects */
+    .project-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.25rem; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 1.5rem; display: flex; flex-direction: column; justify-content: space-between; }
+    .card-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem; }
+    .category { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--primary); font-weight: 700; }
+    .card h3 { font-size: 1.2rem; margin-bottom: 0.5rem; }
+    .card p { color: var(--muted); font-size: 0.92rem; margin-bottom: 1.25rem; }
+    .tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 1.25rem; }
+    .tag { background: var(--bg); border: 1px solid var(--border); color: var(--muted); font-size: 0.78rem; padding: 0.2rem 0.6rem; border-radius: 4px; }
+    .card-links { display: flex; gap: 1rem; border-top: 1px solid var(--border); padding-top: 1rem; font-size: 0.88rem; }
+    .card-links a { color: var(--primary); text-decoration: none; font-weight: 500; }
+    .card-links a:hover { text-decoration: underline; }
+
+    footer { margin-top: 4rem; padding-top: 2rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.88rem; text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="avatar-wrapper" onclick="document.getElementById('dp-input').click()" title="Click to upload photo">
+        <img id="dp-preview" src="moon.jpg" alt="Hafiz Muhammad Burhan Sadiq" class="avatar" />
+        <div class="avatar-overlay">Change<br>Photo</div>
+      </div>
+      <input type="file" id="dp-input" accept="image/*" style="display: none;" />
+
+      <div class="hero-content">
+        <span class="role-pill">Full-Stack Developer</span>
+        <h1>Hafiz Muhammad Burhan Sadiq</h1>
+        <p class="bio">
+          Software Engineering student specializing in end-to-end application development—building responsive web and mobile interfaces, RESTful APIs, and normalized relational databases using Node.js, TypeScript, JavaScript, and PostgreSQL.
+        </p>
+        <div class="cta-group">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="https://github.com/Saleh561" target="_blank" class="btn btn-outline">GitHub (@Saleh561)</a>
+          <a href="mailto:hafizmburhan9@gmail.com" class="btn btn-outline">Get in Touch</a>
+        </div>
+      </div>
+    </header>
+
+    <section>
+      <h2>Technical Stack</h2>
+      <div class="skills-grid">
+        <div class="skill-box">
+          <h3>Frontend & Mobile UI</h3>
+          <p>JavaScript (ES6+), TypeScript, HTML5, CSS3, Mobile-First Responsive Interfaces & UI/UX Prototyping</p>
+        </div>
+        <div class="skill-box">
+          <h3>Backend</h3>
+          <p>Node.js, Express, RESTful API Design, Role-Based Authentication & Payment Workflows (Stripe)</p>
+        </div>
+        <div class="skill-box">
+          <h3>Databases</h3>
+          <p>PostgreSQL, SQL Server (T-SQL), Relational Schema Design, Stored Procedures, Views & Triggers</p>
+        </div>
+        <div class="skill-box">
+          <h3>Core CS & Tooling</h3>
+          <p>C++ (OOP & Data Structures), Git, GitHub, VS Code, Vercel Deployment</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Featured Engineering Projects</h2>
+      <div class="project-grid">
+        
+        <div class="card">
+          <div>
+            <div class="card-top"><span class="category">Full-Stack Application</span></div>
+            <h3>UniFlow Campus Portal</h3>
+            <p>End-to-end campus management platform for transport, hostel, and mess workflows featuring responsive student interfaces, admin approval pipelines, and Stripe payment integration.</p>
+            <div class="tags">
+              <span class="tag">JavaScript</span><span class="tag">HTML5/CSS3</span><span class="tag">SQL</span><span class="tag">Stripe</span>
+            </div>
+          </div>
+          <div class="card-links">
+            <a href="https://github.com/Saleh561/UniFlow" target="_blank">Source Code &rarr;</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div>
+            <div class="card-top"><span class="category">Database & Backend Logic</span></div>
+            <h3>Fuel Supplier Management DB</h3>
+            <p>Normalized 7-table relational database automating supply chain orders, stock threshold monitoring, audit logging, and financial reporting via stored procedures and triggers.</p>
+            <div class="tags">
+              <span class="tag">SQL</span><span class="tag">T-SQL</span><span class="tag">PostgreSQL Concepts</span><span class="tag">Stored Procedures</span><span class="tag">Triggers</span>
+            </div>
+          </div>
+          <div class="card-links">
+            <a href="https://github.com/Saleh561/Fuel-Supplier-Management-System" target="_blank">Source Code &rarr;</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div>
+            <div class="card-top"><span class="category">Web & Mobile UI/UX</span></div>
+            <h3>Responsive Interface Redesign</h3>
+            <p>Mobile-first frontend overhaul addressing layout hierarchy, cross-device responsiveness, visual consistency, and usability bottlenecks using clean semantic HTML and modern CSS.</p>
+            <div class="tags">
+              <span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span><span class="tag">Mobile UI</span>
+            </div>
+          </div>
+          <div class="card-links">
+            <a href="https://github.com/Saleh561/Page-Redesign" target="_blank">Source Code &rarr;</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div>
+            <div class="card-top"><span class="category">Systems & OOP Architecture</span></div>
+            <h3>University Transport & Smart Home Systems</h3>
+            <p>Modular C++ systems demonstrating multi-level inheritance, runtime polymorphism, custom operator overloading, templates, and dynamic memory management.</p>
+            <div class="tags">
+              <span class="tag">C++</span><span class="tag">OOP</span><span class="tag">Polymorphism</span><span class="tag">File Persistence</span>
+            </div>
+          </div>
+          <div class="card-links">
+            <a href="https://github.com/Saleh561/University-Transport-Management-System" target="_blank">Transport Repo &rarr;</a>
+            <a href="https://github.com/Saleh561/Smart-Home-Automation-System" target="_blank">Smart Home Repo &rarr;</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <footer>
+      <p>Built by Hafiz Muhammad Burhan Sadiq &bull; Deployed on Vercel</p>
+    </footer>
+  </div>
+
+  <script>
+    const dpInput = document.getElementById('dp-input');
+    const dpPreview = document.getElementById('dp-preview');
+
+    const savedDp = localStorage.getItem('portfolio_dp');
+    if (savedDp) {
+      dpPreview.src = savedDp;
+    }
+
+    dpInput.addEventListener('change', function () {
+      const file = this.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function (e) {
+        dpPreview.src = e.target.result;
+        localStorage.setItem('portfolio_dp', e.target.result);
+      };
+      reader.readAsDataURL(file);
+    });
+  </script>
+</body>
+</html> -->
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hafiz Muhammad Burhan Sadiq | Full-Stack Developer</title>
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --surface: #131a2a;
+      --border: #232d42;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --primary: #38bdf8;
+      --tag-bg: rgba(56, 189, 248, 0.12);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+    body { background: var(--bg); color: var(--text); line-height: 1.6; }
+    .container { max-width: 1000px; margin: 0 auto; padding: 3rem 1.5rem; }
+    
+    /* Hero & Facebook-style DP Menu */
+    header { padding-bottom: 3rem; border-bottom: 1px solid var(--border); display: flex; align-items: center; gap: 2rem; flex-wrap: wrap; }
+    .dp-container { position: relative; flex-shrink: 0; }
+    .avatar-wrapper { position: relative; width: 130px; height: 130px; border-radius: 50%; cursor: pointer; overflow: hidden; border: 3px solid var(--primary); background: var(--surface); }
+    .avatar { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.2s; }
+    .avatar-wrapper:hover .avatar { transform: scale(1.04); }
+
+    .dp-menu {
+      position: absolute;
+      top: 140px;
+      left: 0;
+      width: 175px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+      display: none;
+      flex-direction: column;
+      overflow: hidden;
+      z-index: 50;
+    }
+    .dp-menu.open { display: flex; }
+    .dp-menu button {
+      background: none;
+      border: none;
+      color: var(--text);
+      padding: 0.7rem 1rem;
+      text-align: left;
+      font-size: 0.9rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      transition: background 0.15s;
+    }
+    .dp-menu button:hover { background: rgba(56, 189, 248, 0.12); color: var(--primary); }
+    .dp-menu button + button { border-top: 1px solid var(--border); }
+
+    /* Full-Screen Photo Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(5, 8, 17, 0.88);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+      z-index: 100;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox-content { position: relative; max-width: 90vw; max-height: 85vh; }
+    .lightbox-content img { max-width: 100%; max-height: 85vh; border-radius: 12px; border: 2px solid var(--border); display: block; }
+    .lightbox-close {
+      position: absolute;
+      top: -14px;
+      right: -14px;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-size: 1.1rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .lightbox-close:hover { border-color: var(--primary); color: var(--primary); }
+
+    .hero-content { flex: 1; min-width: 260px; }
+    .role-pill { display: inline-block; background: var(--tag-bg); color: var(--primary); padding: 0.3rem 0.85rem; border-radius: 999px; font-size: 0.85rem; font-weight: 600; margin-bottom: 0.85rem; }
+    h1 { font-size: 2.3rem; letter-spacing: -0.02em; margin-bottom: 0.75rem; line-height: 1.2; }
+    .bio { color: var(--muted); max-width: 680px; font-size: 1.05rem; margin-bottom: 1.5rem; }
+    .cta-group { display: flex; gap: 1rem; flex-wrap: wrap; }
+    .btn { padding: 0.65rem 1.25rem; border-radius: 6px; text-decoration: none; font-weight: 600; font-size: 0.92rem; transition: 0.2s; }
+    .btn-primary { background: var(--primary); color: #0b0f19; }
+    .btn-primary:hover { opacity: 0.9; }
+    .btn-outline { border: 1px solid var(--border); color: var(--text); }
+    .btn-outline:hover { border-color: var(--primary); color: var(--primary); }
+
+    /* Sections */
+    section { margin-top: 3rem; }
+    h2 { font-size: 1.4rem; margin-bottom: 1.25rem; color: var(--text); }
+
+    /* Tech Stack */
+    .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1rem; }
+    .skill-box { background: var(--surface); border: 1px solid var(--border); padding: 1.1rem; border-radius: 8px; }
+    .skill-box h3 { font-size: 0.95rem; color: var(--primary); margin-bottom: 0.4rem; }
+    .skill-box p { font-size: 0.88rem; color: var(--muted); }
+
+    /* Projects */
+    .project-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.25rem; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 1.5rem; display: flex; flex-direction: column; justify-content: space-between; }
+    .card-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem; }
+    .category { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--primary); font-weight: 700; }
+    .card h3 { font-size: 1.2rem; margin-bottom: 0.5rem; }
+    .card p { color: var(--muted); font-size: 0.92rem; margin-bottom: 1.25rem; }
+    .tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 1.25rem; }
+    .tag { background: var(--bg); border: 1px solid var(--border); color: var(--muted); font-size: 0.78rem; padding: 0.2rem 0.6rem; border-radius: 4px; }
+    .card-links { display: flex; gap: 1rem; border-top: 1px solid var(--border); padding-top: 1rem; font-size: 0.88rem; }
+    .card-links a { color: var(--primary); text-decoration: none; font-weight: 500; }
+    .card-links a:hover { text-decoration: underline; }
+
+    footer { margin-top: 4rem; padding-top: 2rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.88rem; text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="dp-container" id="dp-container">
+        <div class="avatar-wrapper" id="dp-trigger" title="Click for photo options">
+          <img id="dp-preview" src="moon.jpg" alt="Hafiz Muhammad Burhan Sadiq" class="avatar" />
+        </div>
+
+        <div class="dp-menu" id="dp-menu">
+          <button type="button" id="view-dp-btn">&#128065; View Photo</button>
+          <button type="button" id="upload-dp-btn">&#128247; Upload Photo</button>
+        </div>
+        <input type="file" id="dp-input" accept="image/*" style="display: none;" />
+      </div>
+
+      <div class="hero-content">
+        <span class="role-pill">Full-Stack Developer</span>
+        <h1>Hafiz Muhammad Burhan Sadiq</h1>
+        <p class="bio">
+          Software Engineering student specializing in end-to-end application development—building responsive web and mobile interfaces, RESTful APIs, and normalized relational databases using Node.js, TypeScript, JavaScript, and PostgreSQL.
+        </p>
+        <div class="cta-group">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="https://github.com/Saleh561" target="_blank" class="btn btn-outline">GitHub (@Saleh561)</a>
+          <a href="mailto:hafizmburhan9@gmail.com" class="btn btn-outline">Get in Touch</a>
+        </div>
+      </div>
+    </header>
+
+    <section>
+      <h2>Technical Stack</h2>
+      <div class="skills-grid">
+        <div class="skill-box">
+          <h3>Frontend & Mobile UI</h3>
+          <p>JavaScript (ES6+), TypeScript, HTML5, CSS3, Mobile-First Responsive Interfaces & UI/UX Prototyping</p>
+        </div>
+        <div class="skill-box">
+          <h3>Backend</h3>
+          <p>Node.js, Express, RESTful API Design, Role-Based Authentication & Payment Workflows (Stripe)</p>
+        </div>
+        <div class="skill-box">
+          <h3>Databases</h3>
+          <p>PostgreSQL, SQL Server (T-SQL), Relational Schema Design, Stored Procedures, Views & Triggers</p>
+        </div>
+        <div class="skill-box">
+          <h3>Core CS & Tooling</h3>
+          <p>C++ (OOP & Data Structures), Git, GitHub, VS Code, Vercel Deployment</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Featured Engineering Projects</h2>
+      <div class="project-grid">
+        
+        <div class="card">
+          <div>
+            <div class="card-top"><span class="category">Full-Stack Application</span></div>
+            <h3>UniFlow Campus Portal</h3>
+            <p>End-to-end campus management platform for transport, hostel, and mess workflows featuring responsive student interfaces, admin approval pipelines, and Stripe payment integration.</p>
+            <div class="tags">
+              <span class="tag">JavaScript</span><span class="tag">HTML5/CSS3</span><span class="tag">SQL</span><span class="tag">Stripe</span>
+            </div>
+          </div>
+          <div class="card-links">
+            <a href="https://github.com/Saleh561/UniFlow" target="_blank">Source Code &rarr;</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div>
+            <div class="card-top"><span class="category">Database & Backend Logic</span></div>
+            <h3>Fuel Supplier Management DB</h3>
+            <p>Normalized 7-table relational database automating supply chain orders, stock threshold monitoring, audit logging, and financial reporting via stored procedures and triggers.</p>
+            <div class="tags">
+              <span class="tag">SQL</span><span class="tag">T-SQL</span><span class="tag">PostgreSQL Concepts</span><span class="tag">Stored Procedures</span><span class="tag">Triggers</span>
+            </div>
+          </div>
+          <div class="card-links">
+            <a href="https://github.com/Saleh561/Fuel-Supplier-Management-System" target="_blank">Source Code &rarr;</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div>
+            <div class="card-top"><span class="category">Web & Mobile UI/UX</span></div>
+            <h3>Responsive Interface Redesign</h3>
+            <p>Mobile-first frontend overhaul addressing layout hierarchy, cross-device responsiveness, visual consistency, and usability bottlenecks using clean semantic HTML and modern CSS.</p>
+            <div class="tags">
+              <span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span><span class="tag">Mobile UI</span>
+            </div>
+          </div>
+          <div class="card-links">
+            <a href="https://github.com/Saleh561/Page-Redesign" target="_blank">Source Code &rarr;</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div>
+            <div class="card-top"><span class="category">Systems & OOP Architecture</span></div>
+            <h3>University Transport & Smart Home Systems</h3>
+            <p>Modular C++ systems demonstrating multi-level inheritance, runtime polymorphism, custom operator overloading, templates, and dynamic memory management.</p>
+            <div class="tags">
+              <span class="tag">C++</span><span class="tag">OOP</span><span class="tag">Polymorphism</span><span class="tag">File Persistence</span>
+            </div>
+          </div>
+          <div class="card-links">
+            <a href="https://github.com/Saleh561/University-Transport-Management-System" target="_blank">Transport Repo &rarr;</a>
+            <a href="https://github.com/Saleh561/Smart-Home-Automation-System" target="_blank">Smart Home Repo &rarr;</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <footer>
+      <p>Built by Hafiz Muhammad Burhan Sadiq &bull; Deployed on Vercel</p>
+    </footer>
+  </div>
+
+  <!-- Full-size Photo Viewer Modal -->
+  <div class="lightbox" id="dp-lightbox">
+    <div class="lightbox-content">
+      <button type="button" class="lightbox-close" id="lightbox-close" title="Close">&times;</button>
+      <img id="lightbox-img" src="moon.jpg" alt="Hafiz Muhammad Burhan Sadiq" />
+    </div>
+  </div>
+
+  <script>
+    const dpTrigger = document.getElementById('dp-trigger');
+    const dpMenu = document.getElementById('dp-menu');
+    const dpContainer = document.getElementById('dp-container');
+    const viewDpBtn = document.getElementById('view-dp-btn');
+    const uploadDpBtn = document.getElementById('upload-dp-btn');
+    const dpInput = document.getElementById('dp-input');
+    const dpPreview = document.getElementById('dp-preview');
+    const dpLightbox = document.getElementById('dp-lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxClose = document.getElementById('lightbox-close');
+
+    // Load saved photo from browser storage if previously uploaded
+    const savedDp = localStorage.getItem('portfolio_dp');
+    if (savedDp) {
+      dpPreview.src = savedDp;
+      lightboxImg.src = savedDp;
+    }
+
+    // Toggle dropdown menu on DP click
+    dpTrigger.addEventListener('click', (e) => {
+      e.stopPropagation();
+      dpMenu.classList.toggle('open');
+    });
+
+    // Close dropdown when clicking anywhere else
+    document.addEventListener('click', (e) => {
+      if (!dpContainer.contains(e.target)) {
+        dpMenu.classList.remove('open');
+      }
+    });
+
+    // Option 1: View full-size photo
+    viewDpBtn.addEventListener('click', () => {
+      dpMenu.classList.remove('open');
+      lightboxImg.src = dpPreview.src;
+      dpLightbox.classList.add('open');
+    });
+
+    // Close lightbox on X click, background click, or Escape key
+    lightboxClose.addEventListener('click', () => dpLightbox.classList.remove('open'));
+    dpLightbox.addEventListener('click', (e) => {
+      if (e.target === dpLightbox) dpLightbox.classList.remove('open');
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') dpLightbox.classList.remove('open');
+    });
+
+    // Option 2: Upload new photo
+    uploadDpBtn.addEventListener('click', () => {
+      dpMenu.classList.remove('open');
+      dpInput.click();
+    });
+
+    dpInput.addEventListener('change', function () {
+      const file = this.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function (e) {
+        dpPreview.src = e.target.result;
+        lightboxImg.src = e.target.result;
+        localStorage.setItem('portfolio_dp', e.target.result);
+      };
+      reader.readAsDataURL(file);
+    });
+  </script>
+</body>
+</html>
